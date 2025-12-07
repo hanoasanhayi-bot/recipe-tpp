@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/recipe-tpp/static/css/main.a1db1746.css",
+    "main.js": "/recipe-tpp/static/js/main.b351415b.js",
+    "static/js/453.13c9deaf.chunk.js": "/recipe-tpp/static/js/453.13c9deaf.chunk.js",
+    "index.html": "/recipe-tpp/index.html",
+    "main.a1db1746.css.map": "/recipe-tpp/static/css/main.a1db1746.css.map",
+    "main.b351415b.js.map": "/recipe-tpp/static/js/main.b351415b.js.map",
+    "453.13c9deaf.chunk.js.map": "/recipe-tpp/static/js/453.13c9deaf.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a1db1746.css",
+    "static/js/main.b351415b.js"
+  ]
+}
